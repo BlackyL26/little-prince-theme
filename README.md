@@ -11,8 +11,15 @@
 
 ---
 
-## ✨ 动态壁纸预览
+## 🖼️ 实机界面效果展示
 
+### 首页欢迎页（Home View）
+![首页实机效果预览](screenshots/preview-home.jpg)
+
+### 对话界面与宇宙童话绘本边框（Chat View）
+![对话页实机效果预览](screenshots/preview-chat.jpg)
+
+### 原画无缝循环动态壁纸（Animated Wallpaper）
 ![小王子 · 围巾与旭日 动态壁纸预览](assets/little-prince.webp)
 
 ---
@@ -76,6 +83,9 @@ git clone https://github.com/BlackyL26/little-prince-theme.git ~/.gemini/config/
 little-prince-theme/
 ├── plugin.json                     # 插件清单与仓库元数据
 ├── README.md                       # 说明文档
+├── screenshots/
+│   ├── preview-home.jpg            # 首页实机效果截图
+│   └── preview-chat.jpg            # 对话页与宇宙绘本边框实机截图
 ├── assets/
 │   ├── logo.webp                   # 256×256 插件图标
 │   ├── little-prince.webp          # 1280×720 15fps 无缝循环动态壁纸

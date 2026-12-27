@@ -1,0 +1,16 @@
+{
+  "name": "little-prince-theme",
+  "displayName": "小王子 · 围巾与旭日",
+  "description": "灵感源自《小王子》围巾与旭日油画的 Antigravity 双模式 UI 主题（旭日晨曦浅色 + B-612 暮星深色），内置高清动态循环壁纸、宇宙星际童话绘本边框与定制代码语法高亮。",
+  "version": "1.0.0",
+  "logo": "assets/logo.webp",
+  "author": {
+    "name": "BlackyL26",
+    "url": "https://github.com/BlackyL26"
+  },
+  "homepage": "https://github.com/BlackyL26/little-prince-theme#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BlackyL26/little-prince-theme.git"
+  }
+}

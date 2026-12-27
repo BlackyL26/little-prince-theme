@@ -1,0 +1,62 @@
+{
+  "id": "little-prince-dark",
+  "label": "小王子 · 围巾与旭日",
+  "mode": "dark",
+  "seeds": {
+    "background": "#120926",
+    "foreground": "#FFF3D9",
+    "primary": "#F2C144",
+    "primaryForeground": "#1A0B38",
+    "codeForeground": "#FFD470",
+    "sidebar": "#24104F",
+    "card": "#2D165E",
+    "homeGlow": "#8B5CF675",
+    "border": "#F5C754D4",
+    "cardBorder": "#F5CA59CC",
+    "link": "#D0BAFF",
+    "success": "#92DA6B",
+    "warning": "#F7C65E",
+    "error": "#FF7084",
+    "sidebarStrong": "#1D0C42",
+    "cardStrong": "#351B6E",
+    "borderStrong": "#FFD466EB",
+    "cardBorderStrong": "#FFD870F0"
+  },
+  "syntax": {
+    "comment": "#A794CC",
+    "punctuation": "#DDD0F5",
+    "property": "#D0BAFF",
+    "deleted": "#FF7084",
+    "inserted": "#92DA6B",
+    "tag": "#FF7084",
+    "constant": "#FFD470",
+    "number": "#FFD470",
+    "string": "#92DA6B",
+    "attrName": "#D0BAFF",
+    "builtin": "#FFB085",
+    "operator": "#FF94A6",
+    "variable": "#FFF3D9",
+    "attrValue": "#92DA6B",
+    "keyword": "#FF7084",
+    "function": "#FFD470",
+    "className": "#FFB085",
+    "regex": "#FF94A6"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/little-prince.webp",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/little-prince.webp",
+      "rendering": "auto",
+      "opacity": 0.34
+    },
+    "chatColumn": {
+      "src": "assets/frame-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}
